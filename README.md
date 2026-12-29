@@ -1,4 +1,4 @@
-# Sakshii New Year 2027
+# Shreya New Year 2027
 
     npm install
     npm run dev

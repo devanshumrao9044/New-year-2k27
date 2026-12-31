@@ -13,7 +13,7 @@ export default function App(){
  const S=screens[i]
  return <MotionConfig reducedMotion="user">
   <audio ref={a} src={asset('audio/piano.mp3')} loop onPlay={()=>setOn(true)} onPause={()=>setOn(false)} onError={()=>setBad(true)}/>
-  <header><b className="logo">♛<br/>KFm</b><span className="foryou">For You ♡</span>
+  <header><b className="logo" aria-label="S heart D">♛<br/><span className="logo-mark"><span>S</span><span className="logo-heart" aria-hidden="true">♡</span><span>D</span></span></b><span className="foryou">For You ♡</span>
    <div className="player"><button disabled={bad} aria-pressed={on} onClick={()=>on?a.current.pause():play()}>{on?<Music size={16}/>:<VolumeX size={16}/>}{bad?'No audio':on?'Music ON':'Music OFF'}</button>
    <input type="range" aria-label="Volume" min="0" max="1" step=".05" defaultValue="1" onChange={e=>a.current.volume=+e.target.value}/></div></header>
   <div className="petals" aria-hidden>{Array.from({length:14},(_,k)=><i key={k} style={{left:`${k*7.3}%`,animationDelay:`${-k*1.7}s`,animationDuration:`${9+k%5*2}s`}}/>)}</div>

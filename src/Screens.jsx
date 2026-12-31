@@ -49,7 +49,7 @@ export function Gallery({next}){
  </section>}
 
 export function Letter({next}){return <section ref={useIntro()} className="center page">
- <article className="letter"><h2 className="in script">{letter.title}</h2>{letter.lines.map(l=><p key={l} className="in">{l}</p>)}<p className="in script right">{letter.sign}</p></article>
+ <article className="letter"><h2 className="in script">{letter.title}</h2>{letter.lines.map(l=><p key={l} className="in">{l}</p>)}<p className="in signature right">{letter.sign}</p></article>
  <Btn onClick={next}>One Last Surprise</Btn></section>}
 
 export function Finale({next}){return <section ref={useIntro()} className="center page finale">

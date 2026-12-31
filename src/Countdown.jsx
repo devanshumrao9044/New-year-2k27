@@ -1,6 +1,6 @@
 import {useEffect,useState} from 'react'
 import {name} from './content'
-export const unlockAt=new Date(2027,0,1).getTime()
+export const unlockAt=Date.parse('2027-01-01T00:00:00+05:30')
 export default function Countdown({done}){
  const [now,setNow]=useState(Date.now())
  useEffect(()=>{const t=setInterval(()=>{setNow(Date.now());if(Date.now()>=unlockAt)done()},1000);return()=>clearInterval(t)},[])
@@ -9,4 +9,4 @@ export default function Countdown({done}){
  return <section className="center finale"><div className="hero dim"/>
   <p className="caps">A special surprise for</p><h1 className="script neon">{name} ♡</h1>
   <div className="timer" role="timer">{units.map(([l,v])=><div key={l}><b className="script neon">{String(Math.floor(v)).padStart(2,'0')}</b><span className="caps">{l}</span></div>)}</div>
-  <p className="serif">Your surprise opens at midnight, as 2027 begins…</p>{location.hash==='#preview'&&<button className="btn" onClick={done}>Skip countdown (testing)</button>}</section>}
+  <p className="serif">Your surprise opens at midnight IST, as 2027 begins…</p>{location.hash==='#preview'&&<button className="btn" onClick={done}>Skip countdown (testing)</button>}</section>}

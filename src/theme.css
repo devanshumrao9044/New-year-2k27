@@ -33,7 +33,7 @@ button{cursor:pointer}:focus-visible{outline:2px solid var(--gold);outline-offse
 .env .seal{z-index:5;inset:auto;left:calc(50% - 32px);top:44%;width:64px;height:64px;border-radius:50%;background:radial-gradient(#d81b60,#7a0726);color:var(--gold);font-size:1.8rem;line-height:64px;box-shadow:0 3px 10px #0008}
 .grid-photos{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;width:min(1100px,100%);margin:1rem 0}@media(min-width:800px){.grid-photos{grid-template-columns:repeat(4,1fr)}}
 .polaroid{background:var(--ivory);padding:7px 7px 24px;border:1px solid var(--blush);border-radius:6px;box-shadow:0 8px 24px #ff4fa340;rotate:-2deg;transition:rotate .3s,scale .3s}.polaroid:nth-child(even){rotate:2deg}.polaroid:hover{rotate:0deg;scale:1.04}
-.polaroid img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center 35%}
+.polaroid img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 35%}
 .lightbox{position:fixed;inset:0;z-index:30;background:#12051af2;display:grid;place-items:center;padding:4rem 1rem}.lightbox img{max-height:80svh;max-width:100%;border:6px solid var(--ivory);border-radius:6px}
 .round{position:absolute;padding:.7rem;border-radius:50%;border:1px solid var(--blush);background:#1c0a1fcc;box-shadow:var(--glow)}.x{top:1rem;right:1rem}.p{left:.5rem;bottom:1rem}.n{right:.5rem;bottom:1rem}
 .letter{max-width:600px;padding:2.5rem 1.8rem;border-radius:6px;background:repeating-linear-gradient(#fff5ee 0 3px,#fdeee8 3px 4px);color:#5a1636;font:1.1rem/1.8 'Playfair Display',serif;box-shadow:0 0 50px #ff4fa366}.letter p{margin-top:1rem}.letter .script{font-size:2.2rem}.letter .right{text-align:right;font-size:1.7rem}
